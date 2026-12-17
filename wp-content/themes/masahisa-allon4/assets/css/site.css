@@ -1979,6 +1979,11 @@ main [data-reveal].is-shown { opacity: 1; transform: none; }
 /* 料金カードの項目名は語の途中で改行しない（例：金属アレルギー・インプラント本数） */
 .pg-card-row dt{word-break:auto-phrase;overflow-wrap:anywhere}
 
+/* タブレット：右上のハンバーガーボタンと予約ボタンが重ならないよう余白を取る */
+@media(min-width:761px) and (max-width:1100px){.sp-site-header{padding-right:96px}}
+/* スマホ：下層ページの専用ヘッダーはロゴのみ。メニュー帯はハンバーガーメニュー、電話・予約は画面下の固定バーで代替する */
+@media(max-width:760px){.sp-site-header{height:68px;padding:0 84px 0 18px}.sp-site-brand{gap:10px;min-width:0}.sp-site-brand img{width:40px;height:40px}.sp-site-brand b{font-size:17px;white-space:nowrap}.sp-site-brand small{font-size:9px;letter-spacing:.1em;white-space:nowrap}.sp-site-contact,.sp-global-nav{display:none}}
+
 
 /* ==================== WordPressテーマ用の追加 ==================== */
 /* ===== WordPressテーマ用の追加・上書き（scripts/build-wp-theme.mjs が site.css の末尾に連結） ===== */
